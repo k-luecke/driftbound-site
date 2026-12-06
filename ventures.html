@@ -56,10 +56,10 @@
         <span class="field"><span class="num">V1</span> · Open Protocol Standard · x402 &amp; MCP Provenance Infrastructure</span>
         <h3><a href="https://paxiom.org">Paxiom</a> — Open Delivery-Receipt Standard for x402 &amp; Agentic APIs</h3>
         <div class="badges">
-          <span class="badge badge-ots">Open MIT Standard · v0.4.0</span>
+          <span class="badge badge-ots">Open MIT Standard · v0.5.0</span>
           <span class="badge">@paxiom/receipts · paxiom-receipts · api.paxiom.org</span>
         </div>
-        <p class="qtext">Payment headers prove funds moved; Paxiom proves what bytes were delivered in exchange. Paxiom pairs the open <code>paxiom.receipt.v0</code> specification (<code>jcs-sha256</code> &amp; <code>raw-sha256</code> payload binding, <code>Payment-Receipt</code> headers, <code>/.well-known/x402-keys.json</code> seller key pinning, and Ed25519 signatures) with zero-dependency TypeScript and Python SDKs, an Official MCP Registry server (<code>io.github.k-luecke/paxiom-receipts</code>), SSRF-hardened pre-payment seller preflight scanning, and live Base Mainnet USDC settlement counter-attestation.</p>
+        <p class="qtext">Payment headers prove funds moved; Paxiom proves what bytes were delivered in exchange. Paxiom pairs the open <code>paxiom.receipt.v0</code> specification (<code>jcs-sha256</code> &amp; <code>raw-sha256</code> payload binding, collision-free <code>x402</code> + <code>MPP</code> <code>Payment-Receipt</code> / <code>X-Paxiom-Receipt</code> headers, <code>/.well-known/x402-keys.json</code> seller key pinning, and Ed25519 signatures) with zero-dependency TypeScript and Python SDKs (including <code>/guard</code>, <code>/proofs</code>, and <code>/cloud</code>), an Official MCP Registry server (<code>io.github.k-luecke/paxiom-receipts</code>), SSRF-hardened pre-payment seller preflight scanning, and live Base Mainnet USDC settlement counter-attestation.</p>
         <p class="note"><span class="note-label">Public-good posture</span> — 100% open-source MIT specification, SDKs, and self-hostable verifier runtime, paired with a free, rate-limited public reference verifier on <code>api.paxiom.org</code> (offline verification, pre-payment <code>x402</code> preflight scanning, and live Base USDC settlement counter-attestation with zero paywalls or API-key gates). Custom protocol integrations and facilitator/gateway sprints are available as fixed-scope engagements below.</p>
         <div class="paper-links">
           <a href="https://paxiom.org">paxiom.org</a>
