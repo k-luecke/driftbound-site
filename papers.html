@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers &amp; Standards — Driftbound Labs</title>
+<meta name="description" content="Preprints, institutional research whitepapers, preregistered verification packages, and open provenance standards from Driftbound Labs.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Papers &amp; Standards — Driftbound Labs">
+<meta property="og:description" content="Preprints, empirical negative results, preregistered verification artifacts, and open provenance standards.">
+<meta property="og:url" content="https://driftboundlabs.com/papers.html">
+<link rel="canonical" href="https://driftboundlabs.com/papers.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="wordmark" href="/">Driftbound Labs</a>
+    <nav>
+      <a href="/ventures.html">Ventures</a>
+      <a href="/papers.html" aria-current="page">Papers</a>
+      <a href="/research.html">Research</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="pagehead">
+      <span class="kicker">Papers &amp; Open Standards</span>
+      <h1>Preprints, verification packages, and specifications.</h1>
+      <p class="author-bar">
+        Kyle W. Luecke · Driftbound Labs · ORCID
+        <a href="https://orcid.org/0009-0008-0202-7852">0009-0008-0202-7852</a>
+      </p>
+    </div>
+
+    <div class="prose">
+      <p>Every study released by the lab fixes its pass, fail, and inconclusive thresholds
+      before outcome data are inspected and reports failed gates, null comparisons, and
+      regime crossovers alongside positive findings. Companion repositories publish frozen
+      preregistrations or pre-specification manifests, SHA-256 digests, OpenTimestamps
+      anchors where established, and reproduction harnesses so every number can be checked
+      from source.</p>
+      <nav class="paper-jump" aria-label="Quick jump to papers">
+        <a href="#schumann-clock-integrity"><span class="num">01</span> Schumann Clock</a>
+        <a href="#network-native-computation"><span class="num">02</span> Network-Native</a>
+        <a href="#ai-infrastructure-buildout"><span class="num">03</span> AI Physical Layer</a>
+        <a href="#paxiom-receipts"><span class="num">S1</span> Paxiom Receipts</a>
+      </nav>
+    </div>
+
+    <!-- ================= RESEARCH PAPERS & WHITEPAPERS ================= -->
+    <section id="preprints">
+      <span class="section-label">Preprints &amp; Institutional Research · 2026</span>
+      <p class="intro">Three manuscripts spanning geophysical clock-integrity bounds, network-native computation, and physical-layer AI infrastructure bottlenecks.</p>
+
+      <!-- PAPER 01 -->
+      <article class="entry" id="schumann-clock-integrity">
+        <span class="field"><span class="num">04</span> · Geophysics · Time Metrology · GWOSC O3</span>
+        <h3>Exterior Clock-Integrity Auditing via Canonical Coherence of the Schumann Resonance Field</h3>
+        <p class="paper-byline">Kyle W. Luecke · Driftbound Labs · v2.0 (November 2026) · 8 pages</p>
+        <div class="badges">
+          <span class="badge badge-ots">Frozen Preregistration · SHA-256 Verified</span>
+          <span class="badge">P1, P2 &amp; D1 Supported · D2b Not Supported</span>
+        </div>
+        <p class="qtext">Evaluates the global Schumann resonance magnetic field (6–25&nbsp;Hz)
+        as an exterior physical timing channel across the 3,002&nbsp;km LIGO Hanford–Livingston
+        (H1–L1) subterranean vault magnetometer baseline during a preregistered six-hour O3
+        epoch (GPS&nbsp;1264298000–1264319600). Two-axis canonical coherence recovers the
+        shared wavefield without compass or gain calibration, reaching
+        &gamma;&sup2;<sub>can</sub>(<em>f</em><sub>1</sub>)&nbsp;=&nbsp;0.3291
+        (<em>z</em>&nbsp;=&nbsp;24.54 above the off-band empirical null
+        &mu;<sub>0</sub>&nbsp;=&nbsp;0.0399&nbsp;&plusmn;&nbsp;0.0118; 49.9&times; null-corrected
+        vault gain over an unshielded GW170814 pilot) and establishing a six-hour Carter
+        Cramér–Rao timing floor of &sigma;<sub>&tau;</sub>&nbsp;=&nbsp;76.6&nbsp;&mu;s
+        (45.7&nbsp;&mu;s raw).</p>
+        <p class="note"><span class="note-label">Scope &amp; failed stability gate</span> —
+        Preregistered gate <strong>D2b is not supported</strong>: while 11/12 thirty-minute
+        windows were individually significant (<em>p</em>&nbsp;&le;&nbsp;0.05) with a physically
+        bounded median lag (&minus;3.85&nbsp;ms), between-window scatter (MADN&nbsp;=&nbsp;4.95&nbsp;ms)
+        exceeded the 0.796&nbsp;ms stationarity threshold by 6.2&times; (proposed mechanism:
+        diurnal lightning-source migration; companion WWLLN tests in
+        <a href="https://github.com/k-luecke/Geo">k-luecke/Geo</a> also not supported).
+        Reported strictly as an exterior audit bound, not a positioning system or GNSS
+        replacement. Acknowledges GWOSC (LIGO/Virgo/KAGRA) and Robert H. Holzworth / WWLLN
+        (<code>http://wwlln.net</code>).</p>
+        <div class="paper-links">
+          <a href="/papers/Schumann_Clock_Integrity_v2.pdf">PDF (8 pp.)</a>
+          <a href="https://github.com/k-luecke/time-integrity">GitHub (time-integrity)</a>
+          <a href="https://github.com/k-luecke/time-integrity/releases/tag/v2.0.0">Release v2.0.0</a>
+          <a href="https://github.com/k-luecke/Geo">Companion Notebook (Geo)</a>
+          <span class="sha">SHA-256: 88f0e3f6…cab5a9e</span>
+        </div>
+        <details class="bibtex">
+          <summary>BibTeX</summary>
+<pre>@techreport{luecke2026schumann,
+  author      = {Luecke, Kyle W.},
+  title       = {Exterior Clock-Integrity Auditing via Canonical Coherence of the Schumann Resonance Field},
+  institution = {Driftbound Labs},
+  year        = {2026},
+  month       = nov,
+  number      = {v2.0},
+  url         = {https://github.com/k-luecke/time-integrity},
+  note        = {ORCID: 0009-0008-0202-7852}
+}</pre>
+        </details>
+      </article>
+
+      <!-- PAPER 02 -->
+
+      <!-- PAPER 03 -->
+
+      <!-- PAPER 04 -->
+      <article class="entry" id="network-native-computation">
+        <span class="field"><span class="num">05</span> · Distributed Systems · Query Complexity · Protocols</span>
+        <h3>Network-Native Computation: Foundations, Structural Leverage, External Validity, and the Limits of Prospective Governance</h3>
+        <p class="paper-byline">Kyle W. Luecke · Driftbound Labs · v1.0 (October 2026) · 14 pages</p>
+        <div class="badges">
+          <span class="badge badge-ots">8 Reproducible Micro-Experiments</span>
+          <span class="badge">Theorem 1 Lower Bound + Exp08 Negative Result</span>
+        </div>
+        <p class="qtext">Investigates when ordinary, RFC-compliant protocol transitions and
+        continuously maintained substrate invariants evaluate computational distinctions at
+        lower physical cost than local execution without deploying custom code into network
+        nodes. Across eight experiments: DNS <code>DNAME</code>/<code>CNAME</code> rewriting
+        evaluates finite automata with 100% agreement but runs 153.6&times;–268.6&times; slower
+        than local CPU (Exp01); Merkle frontier reconciliation achieves 25.2&times; wall
+        speedup and 3,158&times; wire reduction at <em>N</em>&nbsp;=&nbsp;2<sup>18</sup>,
+        <em>k</em>&nbsp;=&nbsp;1 while explicit mutation logs (&Delta;) beat NNC by 8.9&times;
+        when available (Exp02–Exp04); and geometry-dependent frontier scaling survives stock
+        Git v2.55.0 (23.8&times; wire cut; |<em>F</em>|&nbsp;=&nbsp;19 clustered vs. 34
+        scattered at <em>k</em>&nbsp;=&nbsp;16), 6-peer IPFS Bitswap + Kademlia DHT swarms
+        (13.9&times;–48.5&times; wire cut), and AO/Arweave checkpoint-witness emulation
+        (Exp05–Exp07).</p>
+        <p class="note"><span class="note-label">Prospective governance boundary</span> —
+        In Experiment&nbsp;08 (200 stratified held-out workloads, probe budget
+        <em>B</em>&nbsp;&le;&nbsp;8), zero-hindsight controllers failed pre-specified
+        thresholds (&eta;<sub><em>t</em></sub>&nbsp;=&nbsp;1.803&nbsp;&gt;&nbsp;1.25;
+        catastrophic misroute rate 11.0%&nbsp;&gt;&nbsp;5.0%) and lost to unconditional bulk
+        streaming (&eta;<sub><em>t</em></sub>&nbsp;=&nbsp;1.361), explained by Theorem&nbsp;1,
+        the Merkle Ambiguity Lemma, and tail-loss asymmetry (27.4&times; vs. 3.4&times;).</p>
+        <div class="paper-links">
+          <a href="/papers/Network_Native_Computation.pdf">PDF (14 pp.)</a>
+          <a href="https://github.com/k-luecke/network-native-computation">GitHub (network-native-computation)</a>
+          <a href="https://github.com/k-luecke/network-native-computation/releases/tag/v1.0.0">Release v1.0.0</a>
+          <span class="sha">SHA-256: d7d81762…3ea615b</span>
+        </div>
+        <details class="bibtex">
+          <summary>BibTeX</summary>
+<pre>@techreport{luecke2026network,
+  author      = {Luecke, Kyle W.},
+  title       = {Network-Native Computation: Foundations, Structural Leverage, External Validity, and the Limits of Prospective Governance},
+  institution = {Driftbound Labs},
+  year        = {2026},
+  month       = oct,
+  url         = {https://github.com/k-luecke/network-native-computation},
+  note        = {ORCID: 0009-0008-0202-7852}
+}</pre>
+        </details>
+      </article>
+
+      <!-- PAPER 05 -->
+      <article class="entry" id="ai-infrastructure-buildout">
+        <span class="field"><span class="num">06</span> · Infrastructure Research · Power Grids · Survival Analysis</span>
+        <h3>The Physical Layer of the AI Infrastructure Buildout</h3>
+        <p class="paper-byline">Kyle W. Luecke · Driftbound Labs · Institutional Research Whitepaper (September 2026) · 9 pages</p>
+        <div class="badges">
+          <span class="badge badge-ots">Hash-Locked Cohort Manifests</span>
+          <span class="badge">31 Builds · 2,184 MW Audited</span>
+        </div>
+        <p class="qtext">Reconstructs point-in-time utility interconnection dockets, municipal
+        structural permits, and statutory 811 excavation telemetry across 31 evaluable North
+        American hyperscale data centers and commercial semiconductor fabs (2,184&nbsp;MW
+        announced load). Physical or regulatory divergence preceded corporate schedule
+        revision in 9 of 9 resolved delay cases with an arithmetic median lead of
+        <strong>211 calendar days</strong> (IQR 200–225&nbsp;days); &gt;90-day slip scaled
+        monotonically across four utility interconnection states (0.0%, 37.5%, 100.0%, 100.0%);
+        only <strong>1,128&nbsp;MW (51.6%)</strong> cleared a three-condition execution gate;
+        right-censored Kaplan–Meier substation energization reached a <strong>112.0-week</strong>
+        step median across 18 transitions; and point-in-time physical features reduced Brier
+        calibration error by <strong>84.5%</strong> (0.0383 vs. 0.2476) across 8 of 8 held-out
+        test builds.</p>
+        <p class="note"><span class="note-label">Evidentiary boundary</span> — Cell sizes in
+        the most constrained queue tiers (<em>N</em>&nbsp;=&nbsp;5 and <em>N</em>&nbsp;=&nbsp;4)
+        and the held-out replay partition (<em>N</em>&nbsp;=&nbsp;8) are modest, and the Brier
+        evaluation is a point-in-time retrospective replay with zero live prospective
+        resolutions claimed in this release.</p>
+        <div class="paper-links">
+          <a href="/papers/AI_Infrastructure_Buildout_Whitepaper.pdf">PDF (9 pp.)</a>
+          <span class="sha">SHA-256: 610ace82…73da7b6</span>
+        </div>
+        <details class="bibtex">
+          <summary>BibTeX</summary>
+<pre>@techreport{luecke2026physical,
+  author      = {Luecke, Kyle W.},
+  title       = {The Physical Layer of the AI Infrastructure Buildout},
+  institution = {Driftbound Labs},
+  type        = {Institutional Research Whitepaper},
+  year        = {2026},
+  month       = sep,
+  url         = {https://driftboundlabs.com/papers/AI_Infrastructure_Buildout_Whitepaper.pdf},
+  note        = {ORCID: 0009-0008-0202-7852}
+}</pre>
+        </details>
+      </article>
+
+      <!-- PAPER 06 -->
+    </section>
+
+    <!-- ================= OPEN STANDARDS & SPECIFICATIONS ================= -->
+    <section id="open-standards">
+      <span class="section-label">Open Standards &amp; Provenance Infrastructure</span>
+
+      <article class="entry" id="paxiom-receipts">
+        <span class="field"><span class="num">S1</span> · Cryptographic Provenance · Open MIT Standard (Release v0.5.0)</span>
+        <h3>Paxiom Receipts (<code>paxiom.receipt.v0</code>) &amp; x402 Delivery-Receipt Extension</h3>
+        <p class="paper-byline">Open Specification, Public Reference Verifier &amp; Zero-Dependency SDKs · v0.5.0 (2026)</p>
+        <div class="badges">
+          <span class="badge badge-ots">JCS / Raw SHA-256 + Ed25519</span>
+          <span class="badge">npm · PyPI · MCP Registry</span>
+        </div>
+        <p class="qtext">An open, vendor-neutral cryptographic receipt format (<code>Payment-Receipt</code>) binding HTTP
+        requests, canonical JSON (<code>jcs-sha256</code>) or binary (<code>raw-sha256</code>) outputs, seller key discovery (<code>/.well-known/x402-keys.json</code>), and CAIP-2 / x402 payment
+        references under Ed25519 signatures. Offline checks verify integrity without vendor
+        callbacks, reject unauthorized signer substitution as <code>unauthorized_issuer</code>, and label unchecked settlement claims explicitly as
+        <code>claimed_not_checked</code>.</p>
+        <div class="paper-links">
+          <a href="https://paxiom.org">paxiom.org</a>
+          <a href="https://paxiom.org/standards/receipts/v0/x402-delivery-receipt-extension.md">x402 v2 Extension Draft</a>
+          <a href="https://api.paxiom.org/version">Public Verifier API</a>
+          <a href="https://github.com/k-luecke/paxiom-static">GitHub (paxiom-static)</a>
+          <a href="https://www.npmjs.com/package/@paxiom/receipts">npm (@paxiom/receipts)</a>
+          <a href="https://pypi.org/project/paxiom-receipts/">PyPI (paxiom-receipts)</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= COLOPHON ================= -->
+    <div class="colophon">
+      <p>All manuscripts are typeset from version-controlled Markdown and BibTeX sources with
+      vector figures and reproducible verification scripts. Pre-commitment hashes,
+      OpenTimestamps Bitcoin calendar proofs, and negative-control audits are preserved in each
+      companion repository.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mono">&copy; 2026 Driftbound Labs LLC</span>
+    <span class="mono">
+      <a href="/ventures.html">Ventures</a>
+      ·
+      <a href="https://paxiom.org">paxiom.org</a>
+      ·
+      <a href="https://termbrow.org">termbrow.org</a>
+      ·
+      <a href="https://github.com/k-luecke">GitHub</a>
+      ·
+      <a href="https://orcid.org/0009-0008-0202-7852">ORCID</a>
+      ·
+      <a href="/privacy.html">Privacy</a>
+      ·
+      <a href="/terms.html">Terms</a>
+      ·
+      <a href="mailto:admin@driftboundlabs.com">admin@driftboundlabs.com</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Driftbound Labs</title>
+<meta name="description" content="Applied across the physical sciences, the Driftbound Labs pipeline has identified research that could close a broad range of open problems. Applied directions and active work.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research — Driftbound Labs">
+<meta property="og:description" content="Research identified across the physical sciences; the lab's applied directions and active work.">
+<meta property="og:url" content="https://driftboundlabs.com/research.html">
+<link rel="canonical" href="https://driftboundlabs.com/research.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a class="wordmark" href="/">Driftbound Labs</a>
+    <nav>
+      <a href="/ventures.html">Ventures</a>
+      <a href="/papers.html">Papers</a>
+      <a href="/research.html" aria-current="page">Research</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="pagehead">
+      <span class="kicker">Research</span>
+      <h1>Research identified across the physical sciences.</h1>
+    </div>
+
+    <div class="prose">
+      <p>The pipeline reads widely — across fields, and across specialties within a single
+      field — for gaps where the two sides do not read each other. Often a result already
+      established on one side answers an open question on the other, the missing piece
+      unrecognized as the answer. Across the physical sciences it has surfaced a broad
+      range of such openings.</p>
+
+      <p>Each is carried the same way: from the gap to a probable solution, to an
+      experimental method, to a result. The framing separates the constraint that is
+      really a design choice from the one that is a law or measurement limit, and the
+      confirm, refute, and inconclusive rules are fixed before any data is examined.
+      Further detail is available on request.</p>
+    </div>
+
+    <!-- ================= APPLIED DIRECTIONS ================= -->
+    <section id="applied-directions">
+      <span class="section-label">Applied Directions · the lab's own focus</span>
+      <p class="intro">Five applied problems in resilient timing, navigation, sensing, and
+      trust — closer to the lab's active engineering. Each is stated plainly, with the
+      constraint that keeps it open.</p>
+
+      <div class="entry">
+        <span class="field"><span class="num">01</span></span>
+        <h3>Assured time integrity</h3>
+        <p class="qtext">Whether a distributed set of clocks can hold verifiable time
+        through combined denial and deception — detecting a manipulated synchronization
+        signal, not only surviving a missing one. Most current work addresses holdover,
+        keeping time when a reference is jammed or denied; that handles denial but not
+        deception, since a clock that holds perfectly can still accept a manipulated
+        re-synchronization signal.</p>
+        <p class="note"><span class="note-label">Constraint</span> — with round-trip
+        timing alone, an asymmetric path delay and a clock offset are indistinguishable.
+        Detecting a subtle manipulation requires an independent reference that does not
+        travel through the same channel.</p>
+      </div>
+
+      <div class="entry">
+        <span class="field"><span class="num">02</span></span>
+        <h3>Navigation integrity</h3>
+        <p class="qtext">Whether a magnetic-anomaly navigation system can detect, in real
+        time, when its reference field is being corrupted by space weather or daily
+        variation.</p>
+        <p class="note"><span class="note-label">Constraint</span> — the stable field and
+        the transient corruption reach the same sensor, and cannot be separated at a
+        single node without an independent temporal reference.</p>
+      </div>
+
+      <div class="entry">
+        <span class="field"><span class="num">03</span></span>
+        <h3>Edge trust</h3>
+        <p class="qtext">Whether a disconnected device can continuously authenticate both
+        itself and its operator with no network callback, and degrade predictably rather
+        than catastrophically if it is physically captured.</p>
+        <p class="note"><span class="note-label">Constraint</span> — how much compromising
+        one factor reveals about the other, once the two are combined, is unresolved in
+        the underlying theory. The direction is held pending progress on that question.</p>
+      </div>
+
+      <div class="entry">
+        <span class="field"><span class="num">04</span></span>
+        <h3>Passive distributed sensing</h3>
+        <p class="qtext">Whether a low-cost mesh of passive sensors can detect and locate
+        an object from its magnetic signature and distinguish it from natural geophysical
+        noise at useful range.</p>
+        <p class="note"><span class="note-label">Constraint</span> — a magnetic signature
+        falls off steeply with distance, a hard limit no processing removes, which sets a
+        floor on how dense the mesh must be for a given range.</p>
+      </div>
+
+      <div class="entry">
+        <span class="field"><span class="num">05</span></span>
+        <h3>Data provenance</h3>
+        <p class="qtext">Whether a recorded observation's time and place of origin can
+        remain verifiable after the fact, even if the device that made it is later fully
+        compromised.</p>
+        <p class="note"><span class="note-label">Constraint</span> — a device holding all
+        of its own keys can forge its own clock. A timestamp that survives later
+        compromise requires an external reference the device could not have predicted or
+        manufactured in advance.</p>
+      </div>
+    </section>
+
+    <!-- ================= ACTIVE WORK ================= -->
+    <section id="active-work">
+      <span class="section-label">Active Work</span>
+
+      <div class="project">
+        <h3>Published preprints &amp; verification packages</h3>
+        <p>Full manuscripts, SHA-256 digests, OpenTimestamps Bitcoin proofs, and companion
+        repositories are indexed on <a href="/papers.html">Papers &amp; Standards</a>:
+        <a href="https://github.com/k-luecke/network-native-computation">network-native-computation</a>
+        (8 protocol substrate experiments &amp; bounded-probe lower bound),
+        <a href="/papers/AI_Infrastructure_Buildout_Whitepaper.pdf">The Physical Layer of the AI Infrastructure Buildout</a>.</p>
+        <p class="note"><span class="note-label">Status</span> — v1/v2 preprints and
+        reproducible harnesses published; negative and crossover gates reported alongside
+        positive findings.</p>
+      </div>
+
+      <div class="project">
+        <h3>Operating systems &amp; cryptographic benchmarks</h3>
+        <p class="note"><span class="note-label">Status</span> — open-source research
+        codebases with explicit claim boundaries and negative-result ledgers.</p>
+      </div>
+
+      <div class="project">
+        <h3>Verifiable execution &amp; proof-of-delivery receipts</h3>
+        <p><a href="https://paxiom.org">Paxiom Receipts</a>
+        (<a href="https://github.com/k-luecke/paxiom-static">paxiom-static</a> ·
+        <a href="https://api.paxiom.org/version">api.paxiom.org</a>)
+        implements <code>paxiom.receipt.v0</code>: Ed25519-signed <code>Payment-Receipt</code> headers binding HTTP
+        requests, canonical JSON or raw binary outputs, seller public-key manifests (<code>/.well-known/x402-keys.json</code>), and x402 payment references, paired with zero-dependency
+        TypeScript (<a href="https://www.npmjs.com/package/@paxiom/receipts"><code>@paxiom/receipts</code></a>)
+        and Python (<a href="https://pypi.org/project/paxiom-receipts/"><code>paxiom-receipts</code></a>)
+        SDKs, MCP servers, and a free public Base Mainnet USDC settlement reference verifier.</p>
+        <p class="note"><span class="note-label">Status</span> — open MIT standard at <code>v0.5.0</code> on npm, PyPI,
+        Official MCP Registry, and <code>api.paxiom.org</code>; offline checks report unverified settlement
+        claims explicitly as <code>claimed_not_checked</code> and key-substitution mismatches as <code>unauthorized_issuer</code>.</p>
+      </div>
+
+      <div class="project">
+        <h3>Assured time integrity</h3>
+        <p>The lab's current active focus, and the applied direction (01, above) it is
+        actively pursuing: a way for synchronized clocks to detect a manipulated timing
+        reference, not only a missing one, drawing on a reference independent of the
+        timing channel.</p>
+        <p>Related package:
+        <a href="https://github.com/k-luecke/time-integrity">time-integrity</a>
+        (<a href="/papers/Schumann_Clock_Integrity_v2.pdf">v2.0 preprint PDF</a>)
+        — preregistered O3 measurement package.
+        Status carried from that repository: <strong>P1 verified</strong>;
+        <strong>D2b failed</strong> (lag not stable between windows at the frozen
+        threshold). The package includes sources, checksums, scored results, and
+        reproduction instructions; large capture/state binaries remain external with
+        recorded hashes. It is not a positioning system, timing service, or GNSS
+        replacement.</p>
+        <p class="note"><span class="note-label">Status</span> — in progress; package
+        limits as stated above.</p>
+      </div>
+
+      <div class="project">
+        <h3>Research platform</h3>
+        <p class="note"><span class="note-label">Status</span> — research platform /
+        implemented benchmark.</p>
+      </div>
+
+      <div class="project">
+        <h3>Biometric hashing</h3>
+        <p>A study of biometric-to-key methods, aimed at retaining more usable entropy
+        than a biometric typically reduces to, and at improving how well fuzzy
+        authentication tolerates noise.</p>
+        <p class="note"><span class="note-label">Status</span> — paused while the timing
+        work is the focus.</p>
+      </div>
+    </section>
+
+    <!-- ================= COLOPHON ================= -->
+    <div class="colophon">
+      <p>The method merges literature-based discovery, morphological analysis, and strong
+      inference — established practices, credited as such — and adds one requirement of its
+      own: that every candidate be anchored to a fundamental limit before it is pursued.
+      Further detail and literature anchors are available on request. Where the work
+      touches active or contested research, the stated constraint reflects current
+      understanding and may be revised as the field moves.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mono">&copy; 2026 Driftbound Labs LLC</span>
+    <span class="mono">
+      <a href="/ventures.html">Ventures</a>
+      ·
+      <a href="https://paxiom.org">paxiom.org</a>
+      ·
+      <a href="https://termbrow.org">termbrow.org</a>
+      ·
+      <a href="https://github.com/k-luecke">GitHub</a>
+      ·
+      <a href="https://orcid.org/0009-0008-0202-7852">ORCID</a>
+      ·
+      <a href="/privacy.html">Privacy</a>
+      ·
+      <a href="/terms.html">Terms</a>
+      ·
+      <a href="mailto:admin@driftboundlabs.com">admin@driftboundlabs.com</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
