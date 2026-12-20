@@ -56,6 +56,7 @@
         <a href="#network-native-computation"><span class="num">02</span> Network-Native</a>
         <a href="#ai-infrastructure-buildout"><span class="num">03</span> AI Physical Layer</a>
         <a href="#advisory-ai-vendor-architecture"><span class="num">04</span> Advisory AI Architecture</a>
+        <a href="#retraction-manifold-confinement"><span class="num">05</span> Retraction-Manifold</a>
         <a href="#paxiom-receipts"><span class="num">S1</span> Paxiom Receipts</a>
       </nav>
     </div>
@@ -63,7 +64,7 @@
     <!-- ================= RESEARCH PAPERS & WHITEPAPERS ================= -->
     <section id="preprints">
       <span class="section-label">Preprints &amp; Institutional Research · 2026</span>
-      <p class="intro">Four manuscripts spanning geophysical clock-integrity bounds, network-native computation, physical-layer AI infrastructure bottlenecks, and vendor architecture in regulated advisory AI.</p>
+      <p class="intro">Five manuscripts spanning geophysical clock-integrity bounds, network-native computation, physical-layer AI infrastructure bottlenecks, vendor architecture in regulated advisory AI, and algebraic multi-turn agent tool confinement.</p>
 
       <!-- PAPER 01 -->
       <article class="entry" id="schumann-clock-integrity">
@@ -259,6 +260,64 @@
   month       = sep,
   url         = {https://driftboundlabs.com/papers/Driftbound_Labs_Advisory_AI_Vendor_Architecture.pdf},
   note        = {ORCID: 0009-0008-0202-7852}
+}</pre>
+        </details>
+      </article>
+
+      <!-- PAPER 05 -->
+      <article class="entry" id="retraction-manifold-confinement">
+        <span class="field"><span class="num">05</span> &middot; Agent Security &middot; Information Flow Control &middot; Algebraic Verification</span>
+        <h3>Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation</h3>
+        <p class="paper-byline">Kyle W. Luecke &middot; Driftbound Labs / Paxiom Research &middot; Preprint v1.0 (December 2026) &middot; 5 pages &middot; DOI: <a href="https://doi.org/10.5281/zenodo.25438027">10.5281/zenodo.25438027</a></p>
+        <div class="badges">
+          <span class="badge badge-ots">Zenodo DataCite DOI &middot; 10.5281/zenodo.25438027</span>
+          <span class="badge">MIT Reproducibility Suite &middot; SHA-256 Verified</span>
+        </div>
+        <p class="qtext">Formalizes multi-turn indirect prompt injection and memory poisoning via
+        <em>contextual distinguishability</em> over a factored agent state space
+        &Sigma;&nbsp;=&nbsp;<em>S</em><sub>obs</sub>&nbsp;&times;&nbsp;<em>S</em><sub>aux</sub>&nbsp;&times;&nbsp;<em>K</em><sub>cap</sub>:
+        untrusted transitions that agree with benign execution under immediate output projection
+        (&pi;<sub>obs</sub>&nbsp;&circ;&nbsp;<em>T</em><sub>adv</sub>&nbsp;=&nbsp;&pi;<sub>obs</sub>&nbsp;&circ;&nbsp;<em>T</em><sub>benign</sub>)
+        yet diverge under downstream sink composition
+        (Obs(<em>C</em>&nbsp;&circ;&nbsp;<em>T</em><sub>adv</sub>)&nbsp;&ne;&nbsp;Obs(<em>C</em>&nbsp;&circ;&nbsp;<em>T</em><sub>benign</sub>)).
+        Proves multi-turn composition noninterference via certified idempotent retractions
+        (<em>R<sub>M</sub></em>&nbsp;&circ;&nbsp;<em>R<sub>M</sub></em>&nbsp;=&nbsp;<em>R<sub>M</sub></em>)
+        and constructs an autonomous falsifier that rejects non-idempotent and parser-aliasing
+        pseudo-idempotents (12/12 defective candidates rejected, 4/4 valid retractions promoted
+        into a 6-edge mutual-absorption quotient poset). Across <strong>N&nbsp;=&nbsp;50</strong>
+        paired multi-turn workflows (<em>h</em>&nbsp;&isin;&nbsp;{1,&hellip;,8}) and
+        <strong>300</strong> adversarial trials, monotonic taint IFC utility collapses from
+        <strong>50.7%</strong> at <em>h</em>&nbsp;=&nbsp;1 to <strong>0.0%</strong> by
+        <em>h</em>&nbsp;=&nbsp;4, whereas certified retraction maintains
+        <strong>100.0%</strong> benign utility (<em>p</em><sub>adj</sub>&nbsp;=&nbsp;0.0002)
+        and <strong>0.0%</strong> attack success rate at <strong>12.2&nbsp;&mu;s</strong>
+        median enforcement latency.</p>
+        <p class="note"><span class="note-label">Scope &amp; non-steganographic boundary</span> :
+        Explicitly bounds two architectural limits: (1) if a principal authorizes free-form
+        natural-language summaries of capacity <em>k</em> bits to an external recipient in
+        <em>K</em><sub>0</sub> who colludes with an adversary, up to <em>k</em> bits can be
+        modulated within allowed prose without redirecting any sink or escalating authority;
+        and (2) parser-aliasing elimination holds strictly when downstream tool adapters consume
+        the canonicalized AST emitted by <em>R<sub>M</sub></em> directly rather than re-parsing
+        raw unprojected strings.</p>
+        <div class="paper-links">
+          <a href="/papers/Retraction_Manifold_Confinement.pdf">PDF (5 pp.)</a>
+          <a href="https://doi.org/10.5281/zenodo.25438027">Zenodo DOI (10.5281/zenodo.25438027)</a>
+          <a href="https://zenodo.org/records/25438027">Reproducibility Bundle (Zenodo)</a>
+          <a href="https://paxiom.org/confinement.html">Paxiom Confinement Docs</a>
+          <span class="sha">SHA-256: 7c898eff...aaa514f</span>
+        </div>
+        <details class="bibtex">
+          <summary>BibTeX</summary>
+<pre>@misc{luecke2026retraction,
+  author       = {Luecke, Kyle W.},
+  title        = {Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation},
+  month        = dec,
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25438027},
+  url          = {https://doi.org/10.5281/zenodo.25438027},
+  note         = {ORCID: 0009-0008-0202-7852}
 }</pre>
         </details>
       </article>
