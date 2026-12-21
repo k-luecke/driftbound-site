@@ -25,3 +25,5 @@
 - **What "Compliant" Advisory AI Actually Guarantees** — PDF: https://driftboundlabs.com/papers/Driftbound_Labs_Advisory_AI_Vendor_Architecture.pdf (`14,193` paired FY24-FY25 Form ADV filings, `39` primary citations)
 - **Exterior Clock-Integrity Auditing via Schumann Canonical Coherence (v2.0)** — PDF: https://driftboundlabs.com/papers/Schumann_Clock_Integrity_v2.pdf · Repo: https://github.com/k-luecke/time-integrity
 - **Network-Native Computation** — PDF: https://driftboundlabs.com/papers/Network_Native_Computation.pdf · Repo: https://github.com/k-luecke/network-native-computation
+- **Neocloud GPU Debt, Retirement Money, and the Missing Clearinghouse for Compute** — Essay: https://paxiom.org/underwriting.html
+- **Watt-Hours per Verified Solve (Wh / Solve)** — Benchmark Note: https://paxiom.org/energy.html
