@@ -518,6 +518,15 @@ footer a.mono:hover { color: var(--accent); }
   margin-bottom: 4px;
 }
 
+.bib-finding {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 5px;
+}
+
 .bib-note {
   font-size: 15.8px;
   line-height: 1.55;
