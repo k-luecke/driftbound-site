@@ -1,27 +1,16 @@
+/* Deliberate warm daylight cotton-paper stationery palette */
 :root {
-  --paper:  #FBFAF7;
-  --ink:    #1C201E;
-  --muted:  #5F6763;
-  --faint:  #8A928D;
-  --line:   #E6E3DC;
-  --hair:   #EEECE6;
-  --accent: #3C665B;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper:  #121513;
-    --ink:    #E8EAE6;
-    --muted:  #9AA29D;
-    --faint:  #6E7671;
-    --line:   #262A27;
-    --hair:   #1E2220;
-    --accent: #82B5A7;
-  }
+  --paper:  #FAF8F3;
+  --ink:    #171918;
+  --muted:  #4E5551;
+  --faint:  #78807B;
+  --line:   #DDD8CE;
+  --hair:   #EAE6DD;
+  --accent: #234E43;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
 body {
   background: var(--paper);
@@ -37,7 +26,12 @@ body {
 }
 main { flex: 1 0 auto; }
 
-.wrap { max-width: 42rem; margin: 0 auto; padding: 0 24px; }
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 28px; }
+main .wrap > .prose,
+main .wrap > section > p,
+main .wrap > section > .entry,
+main .wrap > section > .project,
+main .wrap > .colophon { max-width: 44rem; }
 
 a {
   color: var(--accent);
@@ -58,19 +52,29 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 }
 .site .nav {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 16px;
   padding: 20px 24px;
   flex-wrap: wrap;
 }
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-size: 16px;
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--ink);
   border-bottom: 0;
+  line-height: 1;
+}
+.wordmark-mark {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  display: block;
 }
 .site nav {
   display: flex;
@@ -388,38 +392,12 @@ footer a.mono:hover { color: var(--accent); }
 }
 
 /* ==== EDITORIAL MONOGRAPH LAYOUT ==== */
-/* Deliberate warm daylight cotton-paper stationery palette (no generic dark-mode SaaS) */
-:root {
-  --paper: #FAF8F3;
-  --ink: #171918;
-  --muted: #4E5551;
-  --faint: #78807B;
-  --line: #DDD8CE;
-  --hair: #EAE6DD;
-  --accent: #234E43;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --paper: #FAF8F3;
-    --ink: #171918;
-    --muted: #4E5551;
-    --faint: #78807B;
-    --line: #DDD8CE;
-    --hair: #EAE6DD;
-    --accent: #234E43;
-  }
-}
-
-html {
-  color-scheme: light;
-}
 
 .site .nav {
   max-width: 60rem;
   margin: 0 auto;
   padding: 22px 28px;
-  align-items: baseline;
+  align-items: center;
 }
 
 .ed-wrap {
@@ -572,7 +550,7 @@ footer .ed-wrap {
   .ed-mast {
     padding: 40px 0 32px;
   }
-  .ed-wrap, .site .nav {
+  .wrap, .ed-wrap, .site .nav {
     padding-left: 20px;
     padding-right: 20px;
   }

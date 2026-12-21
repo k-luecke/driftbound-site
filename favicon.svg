@@ -1,6 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect x="4" y="4" width="56" height="56" rx="6" fill="#FBFAF7" stroke="#3C665B" stroke-width="3"/>
-  <circle cx="32" cy="32" r="15" stroke="#3C665B" stroke-width="2.5"/>
-  <line x1="17" y1="32" x2="47" y2="32" stroke="#1C201E" stroke-width="2"/>
-  <circle cx="32" cy="32" r="3.5" fill="#3C665B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <style>
+    .ink { stroke: #171918; }
+    .acc-s { stroke: #234E43; }
+    .acc-f { fill: #234E43; }
+    @media (prefers-color-scheme: dark) {
+      .ink { stroke: #E8EAE6; }
+      .acc-s { stroke: #82B5A7; }
+      .acc-f { fill: #82B5A7; }
+    }
+  </style>
+  <circle class="ink" cx="50" cy="50" r="40" stroke-width="5.5"/>
+  <path class="ink" d="M14.8 31 H22 A8 8 0 0 1 30 39 V84.64" stroke-width="5.5" stroke-linecap="butt"/>
+  <path class="ink" d="M85.2 69 H78 A8 8 0 0 1 70 61 V15.36" stroke-width="5.5" stroke-linecap="butt"/>
+  <line class="ink" x1="37.25" y1="36" x2="62.75" y2="36" stroke-width="5.5" stroke-linecap="butt"/>
+  <line class="acc-s" x1="37.25" y1="50" x2="62.75" y2="50" stroke-width="5.5" stroke-linecap="butt"/>
+  <line class="ink" x1="37.25" y1="64" x2="62.75" y2="64" stroke-width="5.5" stroke-linecap="butt"/>
+  <circle class="acc-f" cx="20.2" cy="56.5" r="4.3"/>
+  <circle class="acc-f" cx="79.8" cy="43.5" r="4.3"/>
 </svg>
