@@ -1,29 +1,28 @@
-# Driftbound Labs
+# Driftbound Labs LLC
 
-> Driftbound Labs LLC is an applied research and verification engineering company founded by Kyle W. Luecke (`ORCID: 0009-0008-0202-7852`). It maintains the open Paxiom cryptographic verification standards and confidential compute clearinghouse (`paxiom.org`), conducts primary-record physical-layer infrastructure diligence, and publishes preregistered empirical studies where negative results remain part of the permanent record.
+> Driftbound Labs LLC (`SAM.gov UEI: G35GGLFY1AH7`, U.S. Small Business, Non-Traditional Defense Contractor under `10 U.S.C. 3014`, FOCI: No) is an applied cryptography and verification infrastructure company founded by Kyle W. Luecke (`ORCID: 0009-0008-0202-7852`). It owns patent-pending zero-egress blind AI execution infrastructure (`Paxiom`, U.S. Provisional Patent Application Nos. `64/228,478` & `64/229,802`), licenses primary-record physical-layer capital-build diligence, and engages institutional investors, strategic model/GPU providers, federal agencies, and regulated enterprises.
 
-## Canonical Surfaces
-- Lab & Ventures: https://driftboundlabs.com/
-- Ventures, Telemetry & Contracting: https://driftboundlabs.com/ventures.html
-- Papers & Standards Index: https://driftboundlabs.com/papers.html
-- Active Research Directions: https://driftboundlabs.com/research.html
-- Research Methodology: https://driftboundlabs.com/methodology.html
-- About & Founder: https://driftboundlabs.com/about.html
-- Paxiom (Confidential Compute Clearing & Receipts): https://paxiom.org/ (LLM index: https://paxiom.org/llms.txt)
-- Engineering Notes & Terminal Browser (TermBrow): https://termbrow.org/
-- GitHub: https://github.com/k-luecke
-- Contact: admin@driftboundlabs.com
+## Canonical Corporate Surfaces
+- Corporate & Capital Engagement HQ: https://driftboundlabs.com/
+- Platforms, IP & Capital Engagements: https://driftboundlabs.com/ventures.html
+- Peer-Citable Publications & Zenodo DOIs: https://driftboundlabs.com/papers.html
+- Company Governance & Leadership: https://driftboundlabs.com/about.html
+- Flagship AI Infrastructure Platform (Paxiom): https://paxiom.org/ (LLM index: https://paxiom.org/llms.txt)
+- Founder Personal Technical Notes & Exploratory Lab (TermBrow): https://termbrow.org/
+- Direct Institutional Contact: admin@driftboundlabs.com (technical pilots: kyle@paxiom.org)
 
-## Operating Lines
-1. **Paxiom (`paxiom.org`):** Hardware-attested `AMD SEV-SNP` (`Milan`, `VMPL0`, `DEBUG=0`) + `AWS NitroTPM v2.0` (`PCR4`) confidential inference clearing (`paxiom/monad-1`, Clearing `v0.9.0`, `1,566` offline-verifiable Ed25519 receipts across `2,856` live evaluations: `88.3%` AIME 2024+2025, `87.5%` BFCL v4, `0.0%` AgentDojo v1.2 breach rate), pre-execution tool confinement (`@paxiom/x402-guard@0.9.1`), and the open MIT `paxiom.receipt.v0` & `paxiom.attestation.v0` delivery-receipt standards (`@paxiom/receipts@0.7.2`, `paxiom-receipts`, Official MCP Registry).
-2. **Physical-Layer Infrastructure Diligence:** Point-in-time reconstruction of sovereign utility interconnection dockets, environmental/civil permits, substation transformer procurement state, and statutory 811 excavation activity across North American compute campuses and fiber corridors.
-3. **Scoped Engineering & Sponsored Research:** Fixed-scope sprints for cryptographic receipt verification, agentic tool-call confinement, and preregistered empirical evaluations with explicit falsification criteria.
+## Operating Platforms & IP Assets
+1. **Paxiom (`paxiom.org`, `v0.9.9`, U.S. Patent Pending `64/228,478` & `64/229,802`):** Zero-vocabulary split-trunk blind inference offloading 80% to 92.2% of frontier LLM computation to external commercial, open-weight, or sovereign GPUs with `0` leaked cleartext bytes (`102.5 tok/s` at 32B dense; `73.1 tok/s` at `8 KB/tok` on 128-expert MoE over 25 ms WAN on NVIDIA A100-80GB), black-box Weight-Lock (detecting stealth `5%` LoRA drift `-104%/+36.5%` where cosine stays `0.99988` and silent `INT4` downgrades without inspecting closed weights), `100%` silicon SDC fault detection (`0.0%` FP), Merkle Compliance Rings (`HTTP 403` isolation, `7.44 ms` failover), `AMD SEV-SNP` tool confinement (`0.0%` AgentDojo v1.2 ASR), and MIT Ed25519 delivery receipts (`833`-vector Google Project Wycheproof audit).
+2. **Physical-Layer Capital Build Intelligence:** Point-in-time reconstruction of sovereign utility interconnection dockets, structural permits, right-censored Kaplan-Meier substation energization survival tables (`112.0`-week median), and statutory 811 locate telemetry across North American data center and fiber builds (`31` builds / `2,184 MW` audited; `211`-day median physical divergence lead).
 
-## Published Preprints & Whitepapers (2026)
-- **Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation** — PDF: https://driftboundlabs.com/papers/Retraction_Manifold_Confinement.pdf · DOI: https://doi.org/10.5281/zenodo.25438027
-- **The Physical Layer of the AI Infrastructure Buildout** — PDF: https://driftboundlabs.com/papers/AI_Infrastructure_Buildout_Whitepaper.pdf (`31` North American builds, `2,184 MW`, `211-day` median physical divergence lead, `112.0-week` Kaplan-Meier substation energization median)
-- **What "Compliant" Advisory AI Actually Guarantees** — PDF: https://driftboundlabs.com/papers/Driftbound_Labs_Advisory_AI_Vendor_Architecture.pdf (`14,193` paired FY24-FY25 Form ADV filings, `39` primary citations)
-- **Exterior Clock-Integrity Auditing via Schumann Canonical Coherence (v2.0)** — PDF: https://driftboundlabs.com/papers/Schumann_Clock_Integrity_v2.pdf · Repo: https://github.com/k-luecke/time-integrity
-- **Network-Native Computation** — PDF: https://driftboundlabs.com/papers/Network_Native_Computation.pdf · Repo: https://github.com/k-luecke/network-native-computation
-- **Neocloud GPU Debt, Retirement Money, and the Missing Clearinghouse for Compute** — Essay: https://paxiom.org/underwriting.html
-- **Watt-Hours per Verified Solve (Wh / Solve)** — Benchmark Note: https://paxiom.org/energy.html
+## Engagement Pathways
+- **Institutional & Strategic Capital:** Seed/strategic equity, model-lab and sovereign-GPU co-development partnerships, and commercial background-IP licensing (`100%` privately funded pre-existing IP, clean chain of title, `FOCI: No`; NDA data room available upon request).
+- **Federal & Sovereign Contracting:** Active `SAM.gov` All-Awards registrant (`UEI: G35GGLFY1AH7`) eligible for Firm-Fixed-Price Other Transactions (`OT`), SBIR/STTR, BAA prototypes, and FAR Part 12 commercial software acquisitions.
+- **Enterprise Pilots & Affirmative AI Underwriting:** 14-day NDA WireTap shadow evaluations for defense, healthcare, and financial CISOs/CMIOs, plus approved zero-egress and zero-drift runtime control integrations for affirmative AI liability underwriters.
+
+## Peer-Citable Publications (2026)
+- **Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation** - PDF: https://driftboundlabs.com/papers/Retraction_Manifold_Confinement.pdf · DOI: https://doi.org/10.5281/zenodo.25438027
+- **Network-Native Computation** - PDF: https://driftboundlabs.com/papers/Network_Native_Computation.pdf · DOI: https://doi.org/10.5281/zenodo.25503228
+- **The Physical Layer of the AI Infrastructure Buildout** - PDF: https://driftboundlabs.com/papers/AI_Infrastructure_Buildout_Whitepaper.pdf (`31` builds, `2,184 MW`, `211-day` lead, `112.0-week` Kaplan-Meier median)
+- **What "Compliant" Advisory AI Actually Guarantees** - PDF: https://driftboundlabs.com/papers/Driftbound_Labs_Advisory_AI_Vendor_Architecture.pdf (`14,193` Form ADV filings, `39` citations)
+- **Exterior Clock-Integrity Auditing via Schumann Canonical Coherence (v2.0)** - PDF: https://driftboundlabs.com/papers/Schumann_Clock_Integrity_v2.pdf
