@@ -18,7 +18,7 @@
 ## Engagement Pathways
 - **Institutional & Strategic Capital:** Seed/strategic equity, model-lab and sovereign-GPU co-development partnerships, and commercial background-IP licensing (`100%` privately funded pre-existing IP, clean chain of title, `FOCI: No`; NDA data room available upon request).
 - **Federal & Sovereign Contracting:** Active `SAM.gov` All-Awards registrant (`UEI: G35GGLFY1AH7`) eligible for Firm-Fixed-Price Other Transactions (`OT`), SBIR/STTR, BAA prototypes, and FAR Part 12 commercial software acquisitions.
-- **Enterprise Pilots & Affirmative AI Underwriting:** 14-day NDA WireTap shadow evaluations for defense, healthcare, and financial CISOs/CMIOs, plus approved zero-egress and zero-drift runtime control integrations for affirmative AI liability underwriters.
+- **Enterprise Pilots & Affirmative AI Underwriting:** 14-day NDA shadow evaluations for defense, healthcare, and financial CISOs/CMIOs, plus approved zero-egress and zero-drift runtime control integrations for affirmative AI liability underwriters.
 
 ## Peer-Citable Publications (2026)
 - **Retraction-Manifold Confinement: Eliminating Multi-Turn Agent Composition Exploits Without Monotonic Provenance Saturation** - PDF: https://driftboundlabs.com/papers/Retraction_Manifold_Confinement.pdf · DOI: https://doi.org/10.5281/zenodo.25438027
