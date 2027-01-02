@@ -64,7 +64,7 @@
         <h3><a href="https://paxiom.org">Paxiom</a>: Zero-Vocabulary Blind Split Inference &amp; Black-Box Weight-Lock</h3>
         <div class="badges">
           <span class="badge badge-ots">TRL 4 Verified &middot; 5 GPU Scales (A100-80GB)</span>
-          <span class="badge">v0.9.9 &middot; 833 Wycheproof Vectors &middot; AMD SEV-SNP</span>
+          <span class="badge">v0.10.0 &middot; 833 Wycheproof Vectors &middot; AMD SEV-SNP</span>
         </div>
         <p class="qtext">Paxiom enables regulated defense, Intelligence Community, healthcare, and financial organizations to run commercial closed-weight, open-weight, and Government frontier models over untrusted remote GPUs without exposing plaintext PHI, CUI, or MNPI. The local enclave retains pre-Layer-0 CSPRNG entity aliasing, contrastive subspace scrubbing (collapsing SipIt, Cosine NN, and Ridge inversion to 12.5% chance; 0 leaked bytes across 13.09 MB audited), early/terminal layers, and the unembedding head while offloading 80% to 92.2% of compute to external GPUs at 102.5 tok/s (32B dense) and 73.1 tok/s (128-expert Sparse MoE at 8 KB/tok over 25 ms WAN).</p>
         <p class="note"><span class="note-label">Integrity &amp; provenance layer</span>: Black-box orthogonal Jacobian Weight-Lock catches stealth 5% LoRA tampering (-104%/+36.5% where cosine remains 0.99988) and silent INT4 downgrades (21.06% spread) without reading closed weights; held-out Mahalanobis gating detects 100% of IEEE-754 GPU bit-flips (0.0% FP); Merkle Compliance Rings isolate jurisdictions (HTTP 403, 7.44 ms failover); and every cleared transaction emits an offline-verifiable Ed25519 receipt (<code>paxiom.receipt.v0</code>) alongside 1 ms AMD SEV-SNP tool confinement (0.0% AgentDojo v1.2 ASR).</p>
